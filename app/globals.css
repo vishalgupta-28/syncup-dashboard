@@ -403,3 +403,12 @@ button{font:inherit;cursor:pointer}
 .themeToggle.isDark .moonIcon{opacity:0;transform:rotate(120deg) scale(.4)}
 .themeToggle.isLight .sunIcon{opacity:0;transform:rotate(-120deg) scale(.4)}
 .themeToggle.isLight .moonIcon{opacity:1;transform:rotate(0deg) scale(1)}
+
+/* theme-toggle-btn (Tailwind-style utilities from screenshot, no Tailwind dependency) */
+#theme-toggle-btn{position:relative;display:flex;align-items:center;justify-content:center;width:2rem;height:2rem;padding:.375rem;border:0;border-radius:.25rem;background:transparent;color:#a1a1aa;cursor:pointer;user-select:none;transition:color .2s ease,background-color .2s ease,transform .15s ease}
+#theme-toggle-btn:hover{color:#fff;background:rgba(39,39,42,.8)}
+.dash.lightTheme #theme-toggle-btn{color:#374151}
+.dash.lightTheme #theme-toggle-btn:hover{color:#111827;background:#f3f4f6}
+#theme-toggle-btn:focus{outline:none}
+#theme-toggle-btn:focus-visible{box-shadow:0 0 0 2px rgba(181,224,72,.5)}
+#theme-toggle-btn:active{transform:scale(.92)}

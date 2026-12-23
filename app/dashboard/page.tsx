@@ -128,10 +128,12 @@ export default function Dashboard() {
           <button className="iconBtn" aria-label="Notifications">🔔<span className="dot" /></button>
           <button
             ref={themeBtnRef}
-            className={`iconBtn themeToggle ${dark ? "isDark" : "isLight"}`}
-            aria-label="Toggle light and dark theme"
+            id="theme-toggle-btn"
+            type="button"
+            className={`group relative flex items-center justify-center rounded-sm text-gray-700 dark:text-zinc-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-zinc-800/80 transition-colors duration-200 cursor-pointer select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-su-brand/50 size-8 p-1.5 themeToggle ${dark ? "isDark" : "isLight"}`}
+            aria-label={dark ? "Switch to light mode" : "Switch to dark mode"}
             aria-pressed={!dark}
-            title={dark ? "Switch to light" : "Switch to dark"}
+            title={dark ? "Switch to light mode" : "Switch to dark mode"}
             onClick={toggleTheme}
           >
             <span className="themeIconWrap" aria-hidden="true">

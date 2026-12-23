@@ -351,14 +351,14 @@ button{font:inherit;cursor:pointer}
 .dash.themeReady *::before,
 .dash.themeReady *::after{
   transition-property:background-color,border-color,color,box-shadow,fill,stroke,opacity,transform;
-  transition-duration:.5s;
+  transition-duration:1.2s;
   transition-timing-function:cubic-bezier(.4,0,.2,1);
 }
 /* Keep snappy micro-interactions snappy */
 .dash.themeReady .sideBtn,
 .dash.themeReady .plusBtn,
 .dash.themeReady .postActions button,
-.dash.themeReady .feedTabs button{transition-duration:.5s,.5s,.5s,.5s,.5s,.5s,.25s,.25s}
+.dash.themeReady .feedTabs button{transition-duration:1.2s,1.2s,1.2s,1.2s,1.2s,1.2s,.1.2s,.1.2s}
 
 .dash.darkTheme{color-scheme:dark}
 .dash.lightTheme{color-scheme:light}
@@ -380,7 +380,7 @@ button{font:inherit;cursor:pointer}
 .darkTheme .claimRow,
 .darkTheme .composer textarea{background:transparent}
 .dash input::placeholder,
-.dash textarea::placeholder{color:currentColor;opacity:.45;transition:color .5s ease,opacity .5s ease}
+.dash textarea::placeholder{color:currentColor;opacity:.45;transition:color 1.2s ease,opacity 1.2s ease}
 .dash input,.dash textarea{caret-color:#8fce2e}
 .lightTheme .onlineDot{border-color:#fff}
 .lightTheme .iconBtn .dot{border-color:#f4f6f8}
